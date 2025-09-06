@@ -1,0 +1,206 @@
+[
+    {
+        "id": "u_1fba83379055783a",
+        "username": "teddy",
+        "email": "teddycampbell237@gmail.com",
+        "password_hash": "$2y$10$f4yommgayy.f8ruCdRa9v.g0n51pNsQ8RD8uaUOs3QLP7l0.qEAym",
+        "phone": "",
+        "created_at": 1757071329,
+        "banned": false,
+        "ban_reason": "",
+        "subscription": {
+            "status": "active",
+            "pending_requests": [
+                {
+                    "id": "req_83469acbdbc786d3",
+                    "package_id": 1,
+                    "package_name": "Weekly",
+                    "amount": 50,
+                    "duration_value": 7,
+                    "duration_unit": "hours",
+                    "phone": "0769107256",
+                    "status": "declined",
+                    "created_at": 1757078034,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "f788-45a5-af7d-d2dc9486ca5918365065",
+                        "CheckoutRequestID": "ws_CO_050920251613537769107256",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    },
+                    "admin_action": "declined",
+                    "admin_note": "",
+                    "admin_at": 1757078166
+                },
+                {
+                    "id": "req_91d9bc4a9c58c7b4",
+                    "package_id": 1,
+                    "package_name": "Weekly",
+                    "amount": 1,
+                    "duration_value": 7,
+                    "duration_unit": "hours",
+                    "phone": "0769107256",
+                    "status": "approved",
+                    "created_at": 1757085004,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "f788-45a5-af7d-d2dc9486ca5918629359",
+                        "CheckoutRequestID": "ws_CO_050920251810031769107256",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    },
+                    "admin_action": "approved",
+                    "admin_note": "",
+                    "admin_at": 1757160260
+                },
+                {
+                    "id": "req_e181e2316b228ddf",
+                    "package_id": 1,
+                    "package_name": "Weekly",
+                    "amount": 1,
+                    "duration_value": 7,
+                    "duration_unit": "hours",
+                    "phone": "0769107256",
+                    "status": "approved",
+                    "created_at": 1757085122,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "f788-45a5-af7d-d2dc9486ca5918634698",
+                        "CheckoutRequestID": "ws_CO_050920251812012769107256",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    },
+                    "admin_action": "approved",
+                    "admin_note": "",
+                    "admin_at": 1757085153
+                },
+                {
+                    "id": "req_2e950a197805722c",
+                    "package_id": 1,
+                    "package_name": "Weekly",
+                    "amount": 1,
+                    "duration_value": 7,
+                    "duration_unit": "hours",
+                    "phone": "0769107256",
+                    "status": "approved",
+                    "created_at": 1757085950,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "f788-45a5-af7d-d2dc9486ca5918670717",
+                        "CheckoutRequestID": "ws_CO_050920251825498769107256",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    },
+                    "admin_action": "approved",
+                    "admin_note": "",
+                    "admin_at": 1757112955
+                }
+            ],
+            "pending": false,
+            "package_id": 1,
+            "expires_at": 1757185460
+        },
+        "api_keys": [
+            {
+                "key": "sk_7cf159e5596522ec920dd4bfc0d9c6c97ba4a375ed791fd0",
+                "label": "server",
+                "created_at": 1757080073
+            }
+        ],
+        "payment_accounts": [
+            {
+                "type": "paybill",
+                "number": "3723942",
+                "accountReference": ""
+            }
+        ],
+        "links": [
+            {
+                "id": "link_d2576e8046f31e78",
+                "created_at": 1757084918,
+                "title": "Teddy",
+                "amount": null,
+                "min": null,
+                "max": null,
+                "logo": ""
+            }
+        ]
+    },
+    {
+        "id": "u_f5c5145505b29c72",
+        "username": "Mercy254",
+        "email": "mjb@gmail.com",
+        "password_hash": "$2y$10$iBJ/e9OV1cjZ6eMZOXjH3.ujvwikTRb5Xa6R6uU9GSB/41pbjdKqO",
+        "phone": "0700000000",
+        "created_at": 1757162275,
+        "banned": false,
+        "ban_reason": "",
+        "subscription": {
+            "status": "none",
+            "pending_requests": [
+                {
+                    "id": "req_386a879966cfdaf8",
+                    "package_id": 2,
+                    "package_name": "Monthly",
+                    "amount": 180,
+                    "duration_value": 30,
+                    "duration_unit": "hours",
+                    "phone": "0700000000",
+                    "status": "pending",
+                    "created_at": 1757162363,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "f373-48f0-8696-f5c35e1b0dc658116489",
+                        "CheckoutRequestID": "ws_CO_060920251539226700000000",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    }
+                },
+                {
+                    "id": "req_d04e0beb66b23bc0",
+                    "package_id": 1,
+                    "package_name": "Weekly",
+                    "amount": 1,
+                    "duration_value": 7,
+                    "duration_unit": "hours",
+                    "phone": "0700000000",
+                    "status": "pending",
+                    "created_at": 1757162370,
+                    "daraja_checkout": {
+                        "MerchantRequestID": "52a9-4da9-bbed-1b42c67f864a21222694",
+                        "CheckoutRequestID": "ws_CO_060920251539298700000000",
+                        "ResponseCode": "0",
+                        "ResponseDescription": "Success. Request accepted for processing",
+                        "CustomerMessage": "Success. Request accepted for processing"
+                    }
+                }
+            ]
+        },
+        "api_keys": [],
+        "payment_accounts": [
+            {
+                "type": "paybill",
+                "number": "714777",
+                "accountReference": "440200219987"
+            }
+        ],
+        "links": []
+    },
+    {
+        "id": "u_5ac78355c50b6435",
+        "username": "teddy1",
+        "email": "teddycampbellomondi@gmail.com",
+        "password_hash": "$2y$10$SjhA0Nu4OSeuLTtyJf2TCODqOJBCruHyyWwkwX0mEckUaA2y8.GUq",
+        "phone": "",
+        "created_at": 1757167451,
+        "banned": false,
+        "ban_reason": "",
+        "subscription": {
+            "status": "none",
+            "pending_requests": []
+        },
+        "api_keys": [],
+        "payment_accounts": [],
+        "links": []
+    }
+]

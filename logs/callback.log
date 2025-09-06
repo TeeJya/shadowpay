@@ -1,0 +1,97 @@
+[2025-09-05 17:21:43] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"a523-4af8-988b-08349bd2d4949163187","CheckoutRequestID":"ws_CO_050920251821404769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 17:21:43] Extracted: reference=, status=, amount=, txn_id=
+[2025-09-05 17:21:43] ❌ Missing reference
+[2025-09-05 17:25:54] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"f788-45a5-af7d-d2dc9486ca5918670717","CheckoutRequestID":"ws_CO_050920251825498769107256","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-09-05 17:25:54] Extracted: reference=, status=, amount=, txn_id=
+[2025-09-05 17:25:54] ❌ Missing reference
+[2025-09-05 17:29:32] RAW: 
+[2025-09-05 17:29:32] POST: []
+[2025-09-05 17:29:32] Extracted: reference=, status=, amount=, txn_id=
+[2025-09-05 17:29:32] ❌ Missing reference
+[2025-09-05 17:46:55] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"0797-4056-bd3a-c67607dec4b73177877","CheckoutRequestID":"ws_CO_050920251846524769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 17:46:55] Extracted: reference=, status=, amount=, txn_id=
+[2025-09-05 17:46:55] ❌ Missing reference
+[2025-09-05 17:53:15] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"52a9-4da9-bbed-1b42c67f864a19090054","CheckoutRequestID":"ws_CO_050920251853127769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 17:53:15] Extracted: reference=52a9-4da9-bbed-1b42c67f864a19090054, status=acc0001, amount=, txn_id=ws_CO_050920251853127769017256
+[2025-09-05 17:53:15] Merchant ID from reference: 52a9-4da9-bbed-1b42c67f864a19090054
+[2025-09-05 17:53:15] ❌ Unable to resolve merchant for reference 52a9-4da9-bbed-1b42c67f864a19090054
+[2025-09-05 17:56:27] RAW: 
+[2025-09-05 17:56:27] POST: []
+[2025-09-05 17:56:27] Extracted: reference=, status=, amount=, txn_id=
+[2025-09-05 17:56:27] ❌ Missing reference
+[2025-09-05 17:56:37] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"c841-44c8-891f-ce68f950da541737906","CheckoutRequestID":"ws_CO_050920251856347769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 17:56:37] Extracted: reference=c841-44c8-891f-ce68f950da541737906, status=acc0001, amount=, txn_id=ws_CO_050920251856347769017256
+[2025-09-05 17:56:37] Merchant ID from reference: c841-44c8-891f-ce68f950da541737906
+[2025-09-05 17:56:37] ❌ Unable to resolve merchant for reference c841-44c8-891f-ce68f950da541737906
+[2025-09-05 17:58:34] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"6a2c-4976-a98f-691b8086d62b35794619","CheckoutRequestID":"ws_CO_050920251858320769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 17:58:34] Extracted: reference=6a2c-4976-a98f-691b8086d62b35794619, status=acc0001, amount=, txn_id=ws_CO_050920251858320769017256
+[2025-09-05 17:58:34] Merchant ID from reference: 6a2c-4976-a98f-691b8086d62b35794619
+[2025-09-05 17:58:34] ❌ Unable to resolve merchant for reference 6a2c-4976-a98f-691b8086d62b35794619
+[2025-09-05 18:14:48] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"b81a-423e-ba03-9d04dd022f2817804948","CheckoutRequestID":"ws_CO_050920251914439769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 18:14:48] Extracted: reference=b81a-423e-ba03-9d04dd022f2817804948, status=acc0001, amount=, txn_id=ws_CO_050920251914439769017256
+[2025-09-05 18:14:48] Merchant ID from reference: b81a-423e-ba03-9d04dd022f2817804948
+[2025-09-05 18:14:48] ❌ Unable to resolve merchant for reference b81a-423e-ba03-9d04dd022f2817804948
+[2025-09-05 18:19:57] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"52a9-4da9-bbed-1b42c67f864a19172167","CheckoutRequestID":"ws_CO_050920251919545769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 18:19:57] Extracted: reference=52a9-4da9-bbed-1b42c67f864a19172167, status=acc0001, amount=, txn_id=ws_CO_050920251919545769017256
+[2025-09-05 18:19:57] Merchant ID from reference: 52a9-4da9-bbed-1b42c67f864a19172167
+[2025-09-05 18:19:57] ❌ Unable to resolve merchant for reference 52a9-4da9-bbed-1b42c67f864a19172167
+[2025-09-05 18:21:54] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"56fb-43ca-9625-f4e7250b12b640426187","CheckoutRequestID":"ws_CO_050920251921514769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 18:21:54] Extracted: reference=56fb-43ca-9625-f4e7250b12b640426187, status=acc0001, amount=, txn_id=ws_CO_050920251921514769017256
+[2025-09-05 18:21:54] Merchant ID from reference: 56fb-43ca-9625-f4e7250b12b640426187
+[2025-09-05 18:21:54] ❌ Unable to resolve merchant for reference 56fb-43ca-9625-f4e7250b12b640426187
+[2025-09-05 18:22:12] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"b81a-423e-ba03-9d04dd022f2817828776","CheckoutRequestID":"ws_CO_050920251922099769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-05 18:22:12] Extracted: reference=b81a-423e-ba03-9d04dd022f2817828776, status=acc0001, amount=, txn_id=ws_CO_050920251922099769017256
+[2025-09-05 18:22:12] Merchant ID from reference: b81a-423e-ba03-9d04dd022f2817828776
+[2025-09-05 18:22:12] ❌ Unable to resolve merchant for reference b81a-423e-ba03-9d04dd022f2817828776
+[2025-09-06 00:06:20] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"f788-45a5-af7d-d2dc9486ca5919643984","CheckoutRequestID":"ws_CO_060920250106185769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-06 00:06:20] Extracted: reference=f788-45a5-af7d-d2dc9486ca5919643984, status=acc0001, amount=, txn_id=ws_CO_060920250106185769017256
+[2025-09-06 00:06:20] Merchant ID from reference: f788-45a5-af7d-d2dc9486ca5919643984
+[2025-09-06 00:06:20] ❌ Unable to resolve merchant for reference f788-45a5-af7d-d2dc9486ca5919643984
+[2025-09-06 14:04:35] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"f788-45a5-af7d-d2dc9486ca5920803580","CheckoutRequestID":"ws_CO_060920251504323769017256","ResultCode":"ACC0001","ResultDesc":"The product subscribed to by the identity does not contain the account required for the transaction."}}}
+[2025-09-06 14:04:35] Extracted: reference=f788-45a5-af7d-d2dc9486ca5920803580, status=acc0001, amount=, txn_id=ws_CO_060920251504323769017256, phone=, account=
+[2025-09-06 14:04:35] Merchant ID from reference: f788-45a5-af7d-d2dc9486ca5920803580
+[2025-09-06 14:04:35] ⚠️ Unable to resolve user mapping for provider reference f788-45a5-af7d-d2dc9486ca5920803580. Falling back to merchant_id=f788-45a5-af7d-d2dc9486ca5920803580
+[2025-09-06 14:04:35] Created new payment f788-45a5-af7d-d2dc9486ca5920803580 for merchant f788-45a5-af7d-d2dc9486ca5920803580
+[2025-09-06 14:04:35] Response: {"ok":true,"reference":"f788-45a5-af7d-d2dc9486ca5920803580","status":"acc0001","merchant":"f788-45a5-af7d-d2dc9486ca5920803580","desc":"No phone\/account info in callback"}
+[2025-09-06 14:05:04] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"c841-44c8-891f-ce68f950da543786728","CheckoutRequestID":"ws_CO_060920251504435769107256","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+[2025-09-06 14:05:04] Extracted: reference=c841-44c8-891f-ce68f950da543786728, status=1032, amount=, txn_id=ws_CO_060920251504435769107256, phone=, account=
+[2025-09-06 14:05:04] Merchant ID from reference: c841-44c8-891f-ce68f950da543786728
+[2025-09-06 14:05:04] ⚠️ Unable to resolve user mapping for provider reference c841-44c8-891f-ce68f950da543786728. Falling back to merchant_id=c841-44c8-891f-ce68f950da543786728
+[2025-09-06 14:05:04] Created new payment c841-44c8-891f-ce68f950da543786728 for merchant c841-44c8-891f-ce68f950da543786728
+[2025-09-06 14:05:04] Response: {"ok":true,"reference":"c841-44c8-891f-ce68f950da543786728","status":"1032","merchant":"c841-44c8-891f-ce68f950da543786728","desc":"No phone\/account info in callback"}
+[2025-09-06 14:08:22] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"c841-44c8-891f-ce68f950da543794275","CheckoutRequestID":"ws_CO_060920251508124769107256","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TI65O24Z2X"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20250906150819},{"Name":"PhoneNumber","Value":254769107256}]}}}}
+[2025-09-06 14:08:22] Extracted: reference=c841-44c8-891f-ce68f950da543794275, status=0, amount=, txn_id=ws_CO_060920251508124769107256, phone=254769107256, account=
+[2025-09-06 14:08:22] Merchant ID from reference: c841-44c8-891f-ce68f950da543794275
+[2025-09-06 14:08:22] ⚠️ Unable to resolve user mapping for provider reference c841-44c8-891f-ce68f950da543794275. Falling back to merchant_id=c841-44c8-891f-ce68f950da543794275
+[2025-09-06 14:08:22] Created new payment c841-44c8-891f-ce68f950da543794275 for merchant c841-44c8-891f-ce68f950da543794275
+[2025-09-06 14:08:22] Response: {"ok":true,"reference":"c841-44c8-891f-ce68f950da543794275","status":"0","merchant":"c841-44c8-891f-ce68f950da543794275","desc":"Payment from 254769107256 to wallet "}
+[2025-09-06 14:15:34] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"1a69-4b49-8e49-7ae025204c653802456","CheckoutRequestID":"ws_CO_060920251515232769107256","ResultCode":2043,"ResultDesc":"This organization is not a child organization of the initiator."}}}
+[2025-09-06 14:15:34] Extracted: reference=1a69-4b49-8e49-7ae025204c653802456, status=2043, amount=, txn_id=ws_CO_060920251515232769107256, phone=, account=
+[2025-09-06 14:15:34] Merchant ID from reference: 1a69-4b49-8e49-7ae025204c653802456
+[2025-09-06 14:15:34] ⚠️ Unable to resolve user mapping for provider reference 1a69-4b49-8e49-7ae025204c653802456. Falling back to merchant_id=1a69-4b49-8e49-7ae025204c653802456
+[2025-09-06 14:15:34] Created new payment 1a69-4b49-8e49-7ae025204c653802456 for merchant 1a69-4b49-8e49-7ae025204c653802456
+[2025-09-06 14:15:34] Response: {"ok":true,"reference":"1a69-4b49-8e49-7ae025204c653802456","status":"2043","merchant":"1a69-4b49-8e49-7ae025204c653802456","desc":"This organization is not a child organization of the initiator."}
+[2025-09-06 14:16:24] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"a523-4af8-988b-08349bd2d49411336807","CheckoutRequestID":"ws_CO_060920251516144769107256","ResultCode":2043,"ResultDesc":"This organization is not a child organization of the initiator."}}}
+[2025-09-06 14:16:24] Extracted: reference=a523-4af8-988b-08349bd2d49411336807, status=2043, amount=, txn_id=ws_CO_060920251516144769107256, phone=, account=
+[2025-09-06 14:16:24] Merchant ID from reference: a523-4af8-988b-08349bd2d49411336807
+[2025-09-06 14:16:24] ⚠️ Unable to resolve user mapping for provider reference a523-4af8-988b-08349bd2d49411336807. Falling back to merchant_id=a523-4af8-988b-08349bd2d49411336807
+[2025-09-06 14:16:24] Created new payment a523-4af8-988b-08349bd2d49411336807 for merchant a523-4af8-988b-08349bd2d49411336807
+[2025-09-06 14:16:24] Response: {"ok":true,"reference":"a523-4af8-988b-08349bd2d49411336807","status":"2043","merchant":"a523-4af8-988b-08349bd2d49411336807","desc":"This organization is not a child organization of the initiator."}
+[2025-09-06 14:17:17] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"ca22-4728-b0c9-1e36b5adeee158038679","CheckoutRequestID":"ws_CO_060920251517151769107256","ResultCode":"GV50113","ResultDesc":"The receiver party information is invalid"}}}
+[2025-09-06 14:17:17] Extracted: reference=ca22-4728-b0c9-1e36b5adeee158038679, status=gv50113, amount=, txn_id=ws_CO_060920251517151769107256, phone=, account=
+[2025-09-06 14:17:18] Merchant ID from reference: ca22-4728-b0c9-1e36b5adeee158038679
+[2025-09-06 14:17:18] ⚠️ Unable to resolve user mapping for provider reference ca22-4728-b0c9-1e36b5adeee158038679. Falling back to merchant_id=ca22-4728-b0c9-1e36b5adeee158038679
+[2025-09-06 14:17:18] Created new payment ca22-4728-b0c9-1e36b5adeee158038679 for merchant ca22-4728-b0c9-1e36b5adeee158038679
+[2025-09-06 14:17:18] Response: {"ok":true,"reference":"ca22-4728-b0c9-1e36b5adeee158038679","status":"gv50113","merchant":"ca22-4728-b0c9-1e36b5adeee158038679","desc":"The receiver party information is invalid"}
+[2025-09-06 14:39:28] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"f373-48f0-8696-f5c35e1b0dc658116489","CheckoutRequestID":"ws_CO_060920251539226700000000","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-09-06 14:39:28] Extracted: reference=f373-48f0-8696-f5c35e1b0dc658116489, status=1037, amount=, txn_id=ws_CO_060920251539226700000000, phone=, account=
+[2025-09-06 14:39:28] Merchant ID from reference: f373-48f0-8696-f5c35e1b0dc658116489
+[2025-09-06 14:39:28] ⚠️ Unable to resolve user mapping for provider reference f373-48f0-8696-f5c35e1b0dc658116489. Falling back to merchant_id=f373-48f0-8696-f5c35e1b0dc658116489
+[2025-09-06 14:39:28] Created new payment f373-48f0-8696-f5c35e1b0dc658116489 for merchant f373-48f0-8696-f5c35e1b0dc658116489
+[2025-09-06 14:39:28] Response: {"ok":true,"reference":"f373-48f0-8696-f5c35e1b0dc658116489","status":"1037","merchant":"f373-48f0-8696-f5c35e1b0dc658116489","desc":"DS timeout user cannot be reached."}
+[2025-09-06 14:39:36] RAW: {"Body":{"stkCallback":{"MerchantRequestID":"52a9-4da9-bbed-1b42c67f864a21222694","CheckoutRequestID":"ws_CO_060920251539298700000000","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-09-06 14:39:36] Extracted: reference=52a9-4da9-bbed-1b42c67f864a21222694, status=1037, amount=, txn_id=ws_CO_060920251539298700000000, phone=, account=
+[2025-09-06 14:39:36] Merchant ID from reference: 52a9-4da9-bbed-1b42c67f864a21222694
+[2025-09-06 14:39:36] ⚠️ Unable to resolve user mapping for provider reference 52a9-4da9-bbed-1b42c67f864a21222694. Falling back to merchant_id=52a9-4da9-bbed-1b42c67f864a21222694
+[2025-09-06 14:39:36] Created new payment 52a9-4da9-bbed-1b42c67f864a21222694 for merchant 52a9-4da9-bbed-1b42c67f864a21222694
+[2025-09-06 14:39:36] Response: {"ok":true,"reference":"52a9-4da9-bbed-1b42c67f864a21222694","status":"1037","merchant":"52a9-4da9-bbed-1b42c67f864a21222694","desc":"DS timeout user cannot be reached."}

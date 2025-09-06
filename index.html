@@ -1,0 +1,792 @@
+<div class="main-content">
+        
+<!-- Page Header -->
+<div class="page-header aos-init aos-animate" data-aos="fade-down">
+    <div class="row align-items-center">
+        <div class="col-md-8">
+            <h1>Transaction History</h1>
+            <p>View and manage all your payment transactions with advanced filtering options.</p>
+                    </div>
+        <div class="col-md-4 text-end">
+            <div class="fs-1 opacity-25">
+                                <i class="fas fa-exchange-alt"></i>
+            </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Transaction Statistics -->
+                    <div class="row mb-4">
+                        <div class="col-lg-3 col-md-6 mb-3">
+        <div class="stats-card primary aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+            <div class="stats-icon icon-primary">
+                <i class="fas fa-list"></i>
+            </div>
+            <div class="stats-number">54</div>
+                                <div class="stats-label">Total Transactions</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-3">
+        <div class="stats-card success aos-init aos-animate" data-aos="fade-up" data-aos-delay="200">
+            <div class="stats-icon icon-success">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="stats-number">0</div>
+                                <div class="stats-label">Completed</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-3">
+        <div class="stats-card warning aos-init aos-animate" data-aos="fade-up" data-aos-delay="300">
+            <div class="stats-icon icon-warning">
+                <i class="fas fa-clock"></i>
+            </div>
+            <div class="stats-number">0</div>
+                                <div class="stats-label">Pending</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-3">
+        <div class="stats-card danger aos-init aos-animate" data-aos="fade-up" data-aos-delay="400">
+            <div class="stats-icon icon-danger">
+                <i class="fas fa-times-circle"></i>
+            </div>
+            <div class="stats-number">54</div>
+                                <div class="stats-label">Failed</div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- Filters -->
+<div class="modern-card aos-init aos-animate" data-aos="fade-up">
+    <div class="modern-card-header">
+        <h5><i class="fas fa-filter me-2"></i>Filter Transactions</h5>
+    </div>
+    <div class="modern-card-body">
+        <form method="GET" class="row g-3">
+                                <div class="col-md-3">
+                <label class="form-label">Date From</label>
+                <input type="date" class="form-control" name="date_from" value="">
+                                    </div>
+            <div class="col-md-3">
+                <label class="form-label">Date To</label>
+                <input type="date" class="form-control" name="date_to" value="">
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label">Status</label>
+                                    <select class="form-select" name="status">
+                    <option value="">All Statuses</option>
+                                        <option value="completed">Completed</option>
+                                        <option value="pending">Pending</option>
+                                        <option value="failed">Failed</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label">Type</label>
+                                    <select class="form-select" name="type">
+                                        <option value="">All Types</option>
+                                        <option value="incoming">Incoming</option>
+                                        <option value="outgoing">Outgoing</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label">Channel</label>
+                <select class="form-select" name="channel_id">
+                                        <option value="">All Channels</option>
+                                            <option value="52">
+                            Eanflow Global                                            </option>
+                                                                <option value="73">
+                            Obama Offering                                            </option>
+                                                                <option value="74">
+                            Obama Tithe                                            </option>
+                                                                <option value="53">
+                            Tausi Initiative                                            </option>
+                                                                <option value="51">
+                            Teddy's Payment Wallet                                            </option>
+                                                                            </select>
+                                </div>
+            <div class="col-md-4">
+                <label class="form-label">Search</label>
+                <input type="text" class="form-control" name="search" placeholder="Transaction ID, reference, or description" value="">
+                                </div>
+            <div class="col-md-8 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary btn-modern me-2">
+                    <i class="fas fa-search me-2"></i>Filter
+                                    </button>
+                <a href="transactions.php" class="btn btn-outline-secondary btn-modern">
+                    <i class="fas fa-times me-2"></i>Clear
+                </a>
+                            </div>
+                        </form>
+    </div>
+                    </div>
+
+<!-- Transactions List -->
+                    <div class="modern-card aos-init aos-animate" data-aos="fade-up">
+                        <div class="modern-card-header">
+        <h5><i class="fas fa-list me-2"></i>Transaction History</h5>
+                        </div>
+    <div class="modern-card-body">
+                                        <div class="table-responsive">
+                                    <table class="table">
+                                        <thead>
+                                            <tr>
+                            <th>Transaction ID</th>
+                            <th>Date</th>
+                            <th>Description</th>
+                                                <th>Channel</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX002019</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 30, 2025</div>
+                                    <small class="text-muted">6:21 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254711231301 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68b31712557c7</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 1,300.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001345</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 21, 2025</div>
+                                    <small class="text-muted">11:05 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a77c0d3f519</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 2,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001344</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 21, 2025</div>
+                                    <small class="text-muted">10:58 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a77a5fedd8f</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 4,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001343</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 21, 2025</div>
+                                    <small class="text-muted">10:57 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a77a44c9716</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001281</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 21, 2025</div>
+                                    <small class="text-muted">10:34 AM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254704289964 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a6cc1bcf00b</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 1,300.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001266</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 20, 2025</div>
+                                    <small class="text-muted">11:15 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a62ce1d8354</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 2,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001265</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 20, 2025</div>
+                                    <small class="text-muted">11:15 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a62cd1206aa</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001264</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 20, 2025</div>
+                                    <small class="text-muted">11:14 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254798622052 -&gt; Wallet payment via collection channel (ID: 19) to wallet: WALLET-PAYMENT-00000032</div>
+                                                                            <small class="text-muted">Ref: ACT_68a62c9c823b6</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Teddy's Payment Wallet</div>
+                                        <small class="text-muted">Wallet</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 4,000.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001002</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:33 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769107256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f5339c2129</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001001</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:32 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769017256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f531832fd2</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX001000</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:32 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769107256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f53094e500</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00999</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:29 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769107256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f52443cd28</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00998</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:29 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769107256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f524299059</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00997</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">6:29 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769107256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f523f52734</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00996</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">5:52 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 0769017256 -&gt; Paybill 400222, Account: 584511#OFFERING</div>
+                                                                            <small class="text-muted">Ref: off_689f49ccf392f</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Obama Offering</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 5.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00977</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">12:57 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254769107256 -&gt; Paybill 522533, Account: 7942309</div>
+                                                                            <small class="text-muted">Ref: DON_689f047a36fb6</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Tausi Initiative</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 10.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00976</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">12:55 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254769107256 -&gt; Paybill 522533, Account: 7942309</div>
+                                                                            <small class="text-muted">Ref: DON_689f040d00201</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Tausi Initiative</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 10.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00975</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">12:42 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254769107256 -&gt; Paybill 522533, Account: 7942309</div>
+                                                                            <small class="text-muted">Ref: DON_689f011174c61</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Tausi Initiative</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 10.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00974</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">12:40 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254745901546 -&gt; Paybill 522533, Account: 7942309</div>
+                                                                            <small class="text-muted">Ref: DON_689f00773713b</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Tausi Initiative</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 10.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                            <tr>
+                                                    <td>
+                                    <code class="small">TRX00973</code>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Aug 15, 2025</div>
+                                    <small class="text-muted">12:38 PM</small>
+                                                    </td>
+                                                    <td>
+                                    <div class="fw-semibold">STK Push to 254769107256 -&gt; Paybill 522533, Account: 7942309</div>
+                                                                            <small class="text-muted">Ref: DON_689f002fa0d6d</small>
+                                                                                        </td>
+                                                    <td>
+                                                                                                                    <div class="fw-semibold">Tausi Initiative</div>
+                                        <small class="text-muted">Paybill</small>
+                                                                                                            </td>
+                                                    <td>
+                                    <span class="badge bg-success">
+                                        <i class="fas fa-arrow-down me-1"></i>
+                                        Incoming                                                        </span>
+                                                    </td>
+                                <td>
+                                    <div class="fw-bold text-success">
+                                        +                                        KES 50.00                                    </div>
+                                </td>
+                                                    <td>
+                                                        <span class="status-badge status-failed">
+                                                            <i class="fas fa-times-circle"></i>
+                                                            Failed                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                                                    </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- Pagination -->
+                                                <nav class="mt-4">
+                    <ul class="pagination justify-content-center">
+                                                
+                                                                            <li class="page-item active">
+                                                        <a class="page-link" href="?page=1">
+                                                            1                                                        </a>
+                                                    </li>
+                                                                                                    <li class="page-item ">
+                                                        <a class="page-link" href="?page=2">
+                                                            2                                                        </a>
+                                                    </li>
+                                                                                                    <li class="page-item ">
+                                                        <a class="page-link" href="?page=3">
+                                                            3                                                        </a>
+                                                    </li>
+                                                
+                                                                                                    <li class="page-item">
+                                                        <a class="page-link" href="?page=2">
+                                                            <i class="fas fa-chevron-right"></i>
+                                                        </a>
+                                                    </li>
+                                                                                            </ul>
+                                        </nav>
+                                                                                    </div>
+                    </div>
+                </div>

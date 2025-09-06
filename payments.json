@@ -1,0 +1,93 @@
+{
+    "payments": [
+        {
+            "reference": "abc123",
+            "status": "success",
+            "amount": "1000",
+            "txn_id": "TXN001",
+            "created_at": "2025-09-05T12:34:56Z",
+            "id": "u_1fba83379055783a",
+            "updated_at": "2025-09-05T12:36:00Z"
+        },
+        {
+            "reference": "f788-45a5-af7d-d2dc9486ca5920803580",
+            "merchant_id": "f788-45a5-af7d-d2dc9486ca5920803580",
+            "status": "acc0001",
+            "amount": null,
+            "txn_id": "ws_CO_060920251504323769017256",
+            "description": "No phone\/account info in callback",
+            "created_at": "2025-09-06T14:04:35+02:00",
+            "updated_at": "2025-09-06T14:04:35+02:00"
+        },
+        {
+            "reference": "c841-44c8-891f-ce68f950da543786728",
+            "merchant_id": "c841-44c8-891f-ce68f950da543786728",
+            "status": "1032",
+            "amount": null,
+            "txn_id": "ws_CO_060920251504435769107256",
+            "description": "No phone\/account info in callback",
+            "created_at": "2025-09-06T14:05:04+02:00",
+            "updated_at": "2025-09-06T14:05:04+02:00"
+        },
+        {
+            "reference": "c841-44c8-891f-ce68f950da543794275",
+            "merchant_id": "c841-44c8-891f-ce68f950da543794275",
+            "status": "pending",
+            "amount": null,
+            "txn_id": "ws_CO_060920251508124769107256",
+            "description": "Payment from 254769107256 to wallet ",
+            "created_at": "2025-09-06T14:08:22+02:00",
+            "updated_at": "2025-09-06T14:08:22+02:00"
+        },
+        {
+            "reference": "1a69-4b49-8e49-7ae025204c653802456",
+            "merchant_id": "1a69-4b49-8e49-7ae025204c653802456",
+            "status": "2043",
+            "amount": null,
+            "txn_id": "ws_CO_060920251515232769107256",
+            "description": "This organization is not a child organization of the initiator.",
+            "created_at": "2025-09-06T14:15:34+02:00",
+            "updated_at": "2025-09-06T14:15:34+02:00"
+        },
+        {
+            "reference": "a523-4af8-988b-08349bd2d49411336807",
+            "merchant_id": "a523-4af8-988b-08349bd2d49411336807",
+            "status": "2043",
+            "amount": null,
+            "txn_id": "ws_CO_060920251516144769107256",
+            "description": "This organization is not a child organization of the initiator.",
+            "created_at": "2025-09-06T14:16:24+02:00",
+            "updated_at": "2025-09-06T14:16:24+02:00"
+        },
+        {
+            "reference": "ca22-4728-b0c9-1e36b5adeee158038679",
+            "merchant_id": "ca22-4728-b0c9-1e36b5adeee158038679",
+            "status": "gv50113",
+            "amount": null,
+            "txn_id": "ws_CO_060920251517151769107256",
+            "description": "The receiver party information is invalid",
+            "created_at": "2025-09-06T14:17:18+02:00",
+            "updated_at": "2025-09-06T14:17:18+02:00"
+        },
+        {
+            "reference": "f373-48f0-8696-f5c35e1b0dc658116489",
+            "merchant_id": "f373-48f0-8696-f5c35e1b0dc658116489",
+            "status": "1037",
+            "amount": null,
+            "txn_id": "ws_CO_060920251539226700000000",
+            "description": "DS timeout user cannot be reached.",
+            "created_at": "2025-09-06T14:39:28+02:00",
+            "updated_at": "2025-09-06T14:39:28+02:00"
+        },
+        {
+            "reference": "52a9-4da9-bbed-1b42c67f864a21222694",
+            "merchant_id": "52a9-4da9-bbed-1b42c67f864a21222694",
+            "status": "1037",
+            "amount": null,
+            "txn_id": "ws_CO_060920251539298700000000",
+            "description": "DS timeout user cannot be reached.",
+            "created_at": "2025-09-06T14:39:36+02:00",
+            "updated_at": "2025-09-06T14:39:36+02:00"
+        }
+    ]
+}
